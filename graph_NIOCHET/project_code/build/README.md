@@ -25,3 +25,14 @@ Dijkstra
 
 A*
 ```
+
+
+### Fichier de configuration
+Créez `.vscode/settings.json` si vous utilisez VS Code :
+```json
+{
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+    "files.associations": {
+        "*.h": "cpp"
+    }
+}
