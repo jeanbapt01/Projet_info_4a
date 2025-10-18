@@ -1,6 +1,0 @@
-set(__QT_DEPLOY_TARGET_graph_console_FILE C:/Users/jbnio/OneDrive/Documents/Polytech/Projet_info_4a/graph_NIOCHET/project_code/build/bin/graph_console.exe)
-set(__QT_DEPLOY_TARGET_graph_console_TYPE EXECUTABLE)
-set(__QT_DEPLOY_TARGET_graph_console_RUNTIME_DLLS )
-set(__QT_DEPLOY_TARGET_graph_qt_FILE C:/Users/jbnio/OneDrive/Documents/Polytech/Projet_info_4a/graph_NIOCHET/project_code/build/bin/graph_qt.exe)
-set(__QT_DEPLOY_TARGET_graph_qt_TYPE EXECUTABLE)
-set(__QT_DEPLOY_TARGET_graph_qt_RUNTIME_DLLS C:/Qt/6.9.3/mingw_64/bin/Qt6Widgets.dll;C:/Qt/6.9.3/mingw_64/bin/Qt6Gui.dll;C:/Qt/6.9.3/mingw_64/bin/Qt6Core.dll)
